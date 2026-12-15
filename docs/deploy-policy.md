@@ -40,8 +40,8 @@ Netlify environment variable changes only take effect on the next production dep
 - (empty — first deployed Tue 17 Nov 2026, by hand, at safetradie.installhub.org; Resend key added in Netlify. Redeployed ~9:40 pm at Dean's request: made-up demo address in "How it works")
 
 ## Queue — TechMate
-- Queued on `next` (10 Dec): README note on replacing the AI key. Main job of this deploy: picking up the new `ANTHROPIC_API_KEY` (old key expires 17 Dec 2026). Waiting on Dean: create the new key and paste it into Netlify before Tue 15 Dec 6:30 pm.
-- (empty — last deployed Tue 24 Nov 2026, weekly deploy)
+- (empty — last deployed Tue 15 Dec 2026, weekly deploy: README note on replacing the AI key; picks up whatever `ANTHROPIC_API_KEY` is in Netlify)
+- Waiting on Dean: once Ask TechMate answers on the new key, delete the old key in the Anthropic Console (old key expires 17 Dec 2026).
 - Waiting on Dean: review the Draft guides (quick-fix boxes first); mark reviewed ones `status: reviewed`.
 
 Decided 17 Nov 2026 (Dean): factory default codes that are printed in manufacturer manuals may be published, labelled as factory defaults with the manual and page, plus a reminder to change them. Never publish codes from company in-house docs or any real site's codes.
